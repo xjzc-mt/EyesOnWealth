@@ -46,3 +46,7 @@ out/
 *.db
 *.sqlite3
 *.log
+
+.DS_Store.DS_Store
+._.DS_Store
+**/.DS_Store

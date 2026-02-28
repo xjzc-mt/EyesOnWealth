@@ -1,1 +1,20 @@
-{"font_color": "#000000", "background_color": "#ffffff", "opacity": 1.0, "display_columns": [0, 1, 2, 3, 4, 6, 7], "window_geometry": {"x": 781, "y": 30, "width": 603, "height": 721}}
+{
+  "font_color": "#000000",
+  "background_color": "#ffffff",
+  "opacity": 1.0,
+  "display_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+  ],
+  "window_geometry": {
+    "x": 781,
+    "y": 30,
+    "width": 608,
+    "height": 676
+  }
+}
